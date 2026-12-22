@@ -5,9 +5,9 @@ PortMaster-style launcher for running a PvZ DLC Edition build on R36S (ArkOS, RK
 No game files are included. Bring your own legal copy of the game and the DLC Edition patch.
 
 ## Install
-1. Copy `port/PvZ DLC.sh` and `port/pvzdlc/` to `/roms/ports/` on the SD card.
-2. Put your own game files in `/roms/ports/pvzdlc/gamedata/`.
-3. Put an arm64 DLC Edition build (or a PvZ-Portable aarch64 build) at `/roms/ports/pvzdlc/bin/pvz`.
+1. Copy `PvZ DLC.sh` and the `pvzdlc/` folder from the release zip to `/roms2/ports/`.
+2. Put your own game files in `/roms2/ports/pvzdlc/gamedata/`.
+3. Put an arm64 DLC Edition build (or a PvZ-Portable aarch64 build) at `/roms2/ports/pvzdlc/bin/pvz`.
 4. Launch from Ports. First launch runs `first_run_gles2.sh` once.
 
 ## What the first-run script does

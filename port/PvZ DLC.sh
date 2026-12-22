@@ -1,6 +1,5 @@
 #!/bin/bash
-DIR="/roms/ports/pvzdlc"
-[ -d "$DIR" ] || DIR="/roms2/ports/pvzdlc"
+DIR="/roms2/ports/pvzdlc"
 cd "$DIR" || exit 1
 exec > >(tee -a log.txt) 2>&1
 
